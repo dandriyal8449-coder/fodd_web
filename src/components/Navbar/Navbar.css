@@ -1,0 +1,124 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+    position: relative;
+}
+
+.navbar .logo {
+    width: 150px
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+    font-weight: 500;
+    color: rgb(87, 85, 85);
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.basket {
+    position: relative;
+    color: rgb(87, 85, 85);
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 10px;
+    background-color: tomato;
+    position: absolute;
+    top: 2px;
+    right: -5px;
+}
+
+.navbar-right button {
+    padding: 12px 30px;
+    border-radius: 50px;
+    border: 1px solid tomato;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: white;
+    transition: 0.3s;
+}
+
+.navbar-right button:hover {
+    background-color: rgb(237, 233, 233);
+}
+
+.active {
+    border-bottom: 2px solid rgb(87, 85, 85);
+}
+
+.menu-icon {
+    font-size: 24px;
+    color: rgb(73, 75, 75);
+    cursor: pointer;
+    display: none;
+    z-index: 1;
+}
+
+.small-screen-menu {
+    display: none;
+}
+
+@media (max-width:1050px) {
+    .navbar ul {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    .small-screen-menu {
+        position: absolute;
+        flex-direction: column;
+        display: flex;
+        padding-top: 20px;
+        gap: 20px;
+        top: 0;
+        right: 0;
+        width: 50%;
+        height: 100vh;
+        transition: 3s;
+        background-color: #ffffff;
+    }
+
+    .small-screen-menu .nav-link {
+        padding: 15px 0;
+        margin-left: 30px;
+        list-style: none;
+    }
+}
+
+@media (max-width:750px) {
+    .navbar .logo {
+        width: 130px
+    }
+
+    .navbar-right {
+        gap: 10px;
+    }
+
+    .navbar-right .search {
+        display: none;
+    }
+
+    .basket img {
+        width: 24px;
+    }
+
+    .navbar-right button {
+        padding: 6px 20px;
+    }
+
+}

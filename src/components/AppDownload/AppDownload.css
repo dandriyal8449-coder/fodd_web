@@ -1,0 +1,44 @@
+.app-downlode{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 50%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.app-downlode h2{
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.app-downlode-link{
+    display: flex;
+    gap: 20px;
+}
+
+.app-downlode-link img{
+    width: 200px;
+    transition: 0.3s;
+}
+
+.app-downlode-link img:hover{
+    transform: scale(1.02);
+}
+
+@media (max-width:750px) {
+    .app-downlode{
+        width: 80%;
+    }
+
+    .app-downlode h2{
+        font-size: 25px;
+    }
+
+    .app-downlode-link img{
+        width: 150px;
+    }
+
+}

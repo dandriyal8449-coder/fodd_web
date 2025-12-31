@@ -1,0 +1,53 @@
+.explore-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 40px 0;
+}
+
+.explore-menu h1{
+    font-weight: 600;
+}
+
+.explore-menu-text{
+    color: rgb(75, 73, 73);
+    width: 100%;
+}
+
+.explore-menu-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    text-align: center;
+    margin: 20px 0;
+    overflow-x: scroll;
+}
+
+.explore-menu-list::-webkit-scrollbar{
+    display: none;
+}
+
+.explore-menu-list-item img{
+    width: 7.5vw;
+    min-width: 80px;
+    cursor: pointer;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.explore-menu-list-item p{
+    margin-top: 10px;
+    color: rgb(75, 73, 73);
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.explore-menu-list-item .active{
+    border: 3px solid tomato;
+    padding: 2px;
+}
+.explore-menu hr{
+    border: 1px solid rgb(205, 197, 197);
+}
