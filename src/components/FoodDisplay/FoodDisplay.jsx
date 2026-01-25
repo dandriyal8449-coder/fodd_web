@@ -21,5 +21,4 @@ const FoodDisplay = ({category}) => {
     </div>
   )
 }
-
 export default FoodDisplay

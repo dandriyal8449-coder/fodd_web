@@ -1,4 +1,4 @@
-import { Route, Routes, useSearchParams } from 'react-router-dom'
+import { Route, Routes } from 'react-router-dom'
 import './App.css'
 import Navbar from './components/Navbar/Navbar'
 import { useState } from 'react'
@@ -17,7 +17,7 @@ function App() {
     <>
     {showLogin ? <LoginPopup setShowLogin={setShowLogin} /> : <></>}
     <div className='App'>
-      <Navbar setShowLogin={setShowLogin} />
+    <Navbar setShowLogin={setShowLogin} />
       <Routes>
         <Route path='/' element={<Home />} />
         <Route path='/cart' element={<Cart />}/>
